@@ -4,7 +4,8 @@ Adaptive, AI-powered learning for Telugu & Kannada (and more): colloquial
 speech, slang, code-mixing, honorifics, and role-play conversation — not just
 textbook phrases.
 Live Demo: https://lexa-the-indian-languages-learning.vercel.app/
-Screenshot:
+
+### Screenshot:
 <img width="1872" height="1044" alt="image" src="https://github.com/user-attachments/assets/4daeb70a-37e4-4475-9fc1-49bdfd46e5a1" />
 
 <img width="1872" height="1044" alt="image" src="https://github.com/user-attachments/assets/39915765-f6fa-4eb5-9a09-746c060d1abb" />
